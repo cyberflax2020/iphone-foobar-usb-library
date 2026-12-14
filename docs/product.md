@@ -72,3 +72,5 @@ The M3U removes recursive folder discovery, but a player can still open every
 track to read tags and durations. This is especially visible over a USB-backed
 remote filesystem. Recent foobar2000 versions improve M3U loading behavior;
 the first import can still take longer than subsequent cached openings.
+
+[中文版](product.zh-CN.md)

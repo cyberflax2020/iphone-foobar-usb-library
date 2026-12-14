@@ -57,3 +57,5 @@ interface; iPhone communication remains USB through usbmuxd/libimobiledevice.
 Supported WebDAV methods include OPTIONS, PROPFIND, HEAD, GET, byte-range GET,
 PUT, MKCOL, DELETE, MOVE, LOCK, and UNLOCK. The configured root itself cannot
 be deleted or moved through the bridge.
+
+[中文版](architecture.zh-CN.md)
