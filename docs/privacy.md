@@ -30,3 +30,5 @@ arbitrary Files app locations.
 `webdav_bridge.py` rejects non-loopback bind addresses. Do not modify this
 restriction unless authentication, transport security, and a threat model are
 added first.
+
+[中文版](privacy.zh-CN.md)

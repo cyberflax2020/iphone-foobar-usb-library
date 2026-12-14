@@ -43,3 +43,5 @@ chapter scanning.
 
 Reconnect the phone, then run `scripts/stop.command`. Always stop before
 unplugging. If needed, unmount the exact configured mount point with `umount`.
+
+[中文版](troubleshooting.zh-CN.md)

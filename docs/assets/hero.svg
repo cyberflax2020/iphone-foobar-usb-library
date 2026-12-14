@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">iPhone Foobar USB Library</title>
+  <desc id="desc">Mount and index one iPhone music library on a Mac over USB.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.52" stop-color="#172554"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="1050" cy="70" r="210" fill="#5eead4" opacity="0.07"/>
+  <circle cx="120" cy="430" r="250" fill="#60a5fa" opacity="0.09"/>
+  <text x="600" y="83" fill="#f8fafc" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="40" font-weight="700">iPhone Foobar USB Library</text>
+  <text x="600" y="120" fill="#bfdbfe" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="19">One library · USB mount · Ready-to-open playlist</text>
+  <text x="600" y="149" fill="#99f6e4" text-anchor="middle" font-family="PingFang SC,-apple-system,sans-serif" font-size="18">一份音乐库 · USB 挂载 · 播放列表快速就绪</text>
+  <g filter="url(#shadow)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <rect x="90" y="205" width="260" height="125" rx="22" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
+    <text x="220" y="252" fill="#f8fafc" text-anchor="middle" font-size="22" font-weight="650">iPhone Files</text>
+    <text x="220" y="282" fill="#94a3b8" text-anchor="middle" font-size="16">foobar2000 / Music</text>
+    <text x="220" y="308" fill="#bfdbfe" text-anchor="middle" font-size="14">single persistent copy</text>
+    <rect x="470" y="205" width="260" height="125" rx="22" fill="#0f172a" stroke="url(#accent)" stroke-width="2"/>
+    <text x="600" y="252" fill="#f8fafc" text-anchor="middle" font-size="22" font-weight="650">USB Bridge</text>
+    <text x="600" y="282" fill="#94a3b8" text-anchor="middle" font-size="16">House Arrest + AFC</text>
+    <text x="600" y="308" fill="#99f6e4" text-anchor="middle" font-size="14">localhost WebDAV only</text>
+    <rect x="850" y="205" width="260" height="125" rx="22" fill="#0f172a" stroke="#5eead4" stroke-width="2"/>
+    <text x="980" y="248" fill="#f8fafc" text-anchor="middle" font-size="22" font-weight="650">Mac Library</text>
+    <text x="980" y="278" fill="#94a3b8" text-anchor="middle" font-size="16">Desktop mount + M3U</text>
+    <text x="980" y="305" fill="#99f6e4" text-anchor="middle" font-size="14">Finder · foobar2000</text>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round">
+    <path d="M365 267 H445"/>
+    <path d="M745 267 H825"/>
+  </g>
+  <g fill="#5eead4">
+    <path d="M445 267 l-14 -9 v18z"/>
+    <path d="M825 267 l-14 -9 v18z"/>
+  </g>
+  <text x="600" y="385" fill="#cbd5e1" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14">No iCloud · No LAN transfer · No kernel extension / 不用云同步 · 不走局域网 · 不装内核扩展</text>
+</svg>
