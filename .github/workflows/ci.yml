@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Python syntax and CLI help
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python3 src/webdav_bridge.py --help
+          PYTHONDONTWRITEBYTECODE=1 python3 src/build_m3u.py --help
+      - name: Check shell syntax
+        run: bash -n scripts/*.command
+      - name: Validate LaunchAgent template
+        run: plutil -lint launchd/com.local.iphone-files-usb-mount.plist.template
+      - name: Check for local identity leaks
+        run: |
+          if rg -n 'bytedance|000081|Anson|E92401C|Lemon Tree|调音后|Monet' . \
+            --glob '!.github/workflows/ci.yml'; then
+            echo 'Found a local identity marker' >&2
+            exit 1
+          fi
